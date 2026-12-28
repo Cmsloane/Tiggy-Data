@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "llmapi-hub": {
+      "type": "http",
+      "url": "https://api.llmapi.ai/v1/mcp"
+    }
+  }
+}
